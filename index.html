@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Faith Property Pro Services LLC · Remodeling & Construction in Atlanta</title>
+<meta name="description" content="Remodeling, construction and professional home services across metro Atlanta. Call or text Johny Cruz at 678-847-1249.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+html,body{background:#0b1426}
+:root{
+  --u:min(calc(100vw/1600),calc(100vh/900));
+  --k:1;--k2:1;--dip:0;
+  --navy:#0b1426;--navy2:#13203a;--paper:#f5f2ec;--ink-d:#14202f;--muted:#5d6878;
+  --flame:#f26a1d;--flame2:#ffb347;--blue:#2f6fb2;
+  --ink:color-mix(in srgb,#14202f calc((1 - var(--k))*100%),#fff);
+  --nav:color-mix(in srgb,#1b2736 calc((1 - var(--k))*100%),#eef1f6);
+  --soft:color-mix(in srgb,#1b2736 calc((1 - var(--k))*100%),#dfe5ee);
+  --disp:"Archivo",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#fff;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--flame);outline-offset:3px;border-radius:6px}
+img{max-width:100%}
+
+/* ---------- HERO (fog house) ---------- */
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;isolation:isolate;background:#0b1426}
+.layer,.layer img{position:absolute;inset:0;width:100%;height:100%}
+.layer img{display:block;object-fit:cover;object-position:50% 62%}
+.sky img{filter:blur(calc(7*var(--u)));transform:scale(1.05)}
+#skyN{opacity:var(--k)}
+.home{will-change:transform;transform:translate3d(0,var(--sink,0px),0)}
+.home .set{position:absolute;inset:0;visibility:hidden}
+.home .set.is-on{visibility:visible}
+.home .cut{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.ground{-webkit-mask-image:linear-gradient(transparent 54%,#000 64%);mask-image:linear-gradient(transparent 54%,#000 64%)}
+.tilt{position:absolute;inset:0;pointer-events:none;-webkit-backdrop-filter:blur(calc(9*var(--u)));backdrop-filter:blur(calc(9*var(--u)));-webkit-mask-image:linear-gradient(transparent 70%,#000 92%);mask-image:linear-gradient(transparent 70%,#000 92%)}
+#fog{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ui{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;pointer-events:none}
+.ui a,.ui button{pointer-events:auto}
+.bar{width:100%;display:flex;align-items:center;padding:calc(22*var(--u)) calc(38*var(--u)) 0;color:var(--nav)}
+.logo{display:flex;align-items:center;gap:calc(11*var(--u));color:var(--ink);flex:1 1 0;line-height:1}
+.logo svg{width:calc(44*var(--u));height:calc(44*var(--u));flex:none}
+.logo b{display:block;font-family:var(--disp);font-size:calc(21*var(--u));font-weight:800;letter-spacing:.01em}
+.logo small{display:block;margin-top:calc(4*var(--u));font-size:calc(11.5*var(--u));font-weight:600;letter-spacing:.22em;opacity:.75}
+.links{display:flex;gap:calc(40*var(--u));list-style:none;font-size:calc(16.5*var(--u));font-weight:500;opacity:calc(1 - var(--dip)*.82)}
+.links a{position:relative}
+.links a:after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--flame);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.links a:hover:after{transform:scaleX(1)}
+.side{flex:1 1 0;display:flex;align-items:center;justify-content:flex-end;gap:calc(26*var(--u));font-size:calc(16.5*var(--u));font-weight:500}
+.side .tel{opacity:calc(1 - var(--dip)*.82);display:flex;align-items:center;gap:8px}
+.side .tel svg{width:16px;height:16px}
+.lang{height:calc(36*var(--u));min-width:calc(46*var(--u));padding:0 10px;border-radius:99px;border:1px solid color-mix(in srgb,#14202f calc((1 - var(--k))*40%),rgba(255,255,255,.4));font-size:calc(13.5*var(--u));font-weight:600;letter-spacing:.06em;color:var(--nav)}
+.cta{display:inline-flex;align-items:center;height:calc(46*var(--u));padding:0 calc(26*var(--u));border-radius:99px;font-weight:600;
+  background:color-mix(in srgb,#0d1117 calc((1 - var(--k))*100%),#fff);color:color-mix(in srgb,#fff calc((1 - var(--k))*100%),#0d1117);opacity:calc(1 - var(--dip)*.62);transition:transform .25s}
+.cta:hover{transform:translateY(-1px)}
+.hero h1{margin-top:calc(70*var(--u));text-align:center;font-family:var(--disp);font-size:calc(66*var(--u));line-height:1.06;font-weight:700;letter-spacing:-.025em;color:var(--ink)}
+.hero h1>span{display:block}
+.hero h1 .l1,.hero h1 .y{opacity:calc(1 - var(--dip)*.8)}
+.hero h1 i{font-style:normal;color:color-mix(in srgb,#14202f calc((1 - var(--k2))*42%),color-mix(in srgb,#fff calc(var(--k2)*100%),#7c8794))}
+.hero h1 .y{display:inline-block;position:relative}
+.brush{position:absolute;left:-2%;bottom:-.16em;width:104%;height:.32em;overflow:visible}
+.brush path{fill:none;stroke:url(#flameG);stroke-width:9;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:paint 1.1s .7s cubic-bezier(.6,.1,.2,1) forwards}
+@keyframes paint{to{stroke-dashoffset:0}}
+.dock{margin-top:auto;padding-bottom:calc(40*var(--u));display:flex;flex-direction:column;align-items:center}
+.toggle{position:relative;display:grid;grid-template-columns:1fr 1fr;width:calc(524*var(--u));height:calc(86*var(--u));padding:calc(2*var(--u));border-radius:calc(16*var(--u));overflow:hidden;
+  background:rgba(120,132,140,.34);border:1px solid rgba(255,255,255,.2);-webkit-backdrop-filter:blur(calc(14*var(--u)));backdrop-filter:blur(calc(14*var(--u)))}
+.toggle button{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(3*var(--u));border-radius:calc(13*var(--u));color:#fff;overflow:hidden}
+.toggle button:before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(160deg,#fff4e8,#ffc58f 90%);box-shadow:inset 0 0 calc(18*var(--u)) rgba(255,255,255,.65);opacity:var(--on)}
+.toggle b,.toggle small{position:relative;color:color-mix(in srgb,#2a1a0e calc(var(--on)*100%),#fff)}
+.toggle b{font-size:calc(23*var(--u));font-weight:600;letter-spacing:-.012em}
+.toggle small{font-size:calc(15*var(--u));opacity:.72}
+.toggle button:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+#bm{--on:calc(1 - var(--k))}#bn{--on:var(--k)}
+.cap{margin-top:calc(22*var(--u));text-align:center;font-size:calc(16.4*var(--u));line-height:1.35;color:var(--soft)}
+.cap b{font-weight:600}
+
+/* ---------- Sticky bar ---------- */
+.sticky{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px clamp(16px,3vw,38px);
+  background:rgba(11,20,38,.78);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08);
+  transform:translateY(-110%);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.sticky.show{transform:none}
+.sticky .logo{--k:1;flex:none;color:#fff}
+.sticky .logo b{font-size:17px}.sticky .logo small{font-size:10px;margin-top:3px}.sticky .logo svg{width:36px;height:36px}
+.sticky nav{display:flex;gap:30px;font-size:15px;font-weight:500;color:#dfe5ee}
+.sticky nav a:hover{color:#fff}
+.sticky .right{display:flex;align-items:center;gap:12px}
+.sticky .lang{height:34px;min-width:44px;font-size:13px;color:#fff;border-color:rgba(255,255,255,.35)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:46px;padding:0 24px;border-radius:99px;font-weight:600;font-size:15.5px;transition:transform .25s,box-shadow .25s,background .25s}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-f{background:linear-gradient(135deg,var(--flame),#ff8a3d);color:#fff;box-shadow:0 8px 24px -10px rgba(242,106,29,.9)}
+.btn-f:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(242,106,29,1)}
+.btn-o{border:1px solid rgba(255,255,255,.3);color:#fff}
+.btn-o:hover{background:rgba(255,255,255,.08)}
+.btn-d{background:var(--ink-d);color:#fff}
+.btn-d:hover{transform:translateY(-2px)}
+
+/* ---------- Common ---------- */
+section{position:relative}
+.wrap{width:min(1240px,100% - 48px);margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--flame)}
+.eyebrow:before{content:"";width:26px;height:2px;background:currentColor;border-radius:2px}
+.h2{font-family:var(--disp);font-size:clamp(34px,4.6vw,60px);line-height:1.04;font-weight:700;letter-spacing:-.025em;margin-top:18px}
+.lead{font-size:clamp(16px,1.35vw,19px);line-height:1.55;max-width:560px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0)*90ms)}
+.rv.in{opacity:1;transform:none}
+
+/* marquee */
+.marquee{background:var(--flame);color:#1b0d03;overflow:hidden;padding:18px 0;border-block:1px solid rgba(0,0,0,.08)}
+.track{display:flex;gap:0;width:max-content;animation:slide 38s linear infinite}
+.track span{display:flex;align-items:center;gap:28px;padding-right:28px;font-family:var(--disp);font-weight:700;font-size:clamp(18px,2vw,26px);letter-spacing:-.01em;white-space:nowrap}
+.track span:after{content:"";width:10px;height:10px;background:#1b0d03;transform:rotate(45deg)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* services */
+.services{background:var(--paper);color:var(--ink-d);padding:clamp(80px,10vw,140px) 0}
+.sv-head{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:56px}
+.sv-head .lead{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{position:relative;background:#fff;border-radius:22px;padding:34px 30px 32px;border:1px solid #e7e1d6;overflow:hidden;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s,border-color .45s}
+.card:before{content:"";position:absolute;inset:auto 0 0 0;height:4px;background:linear-gradient(90deg,var(--flame),var(--flame2));transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(20,32,47,.35);border-color:#e0d6c6}
+.card:hover:before{transform:scaleX(1)}
+.ico{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:#eef3fa;color:var(--blue);margin-bottom:26px;transition:background .4s,color .4s,transform .5s}
+.ico svg{width:28px;height:28px}
+.card:hover .ico{background:var(--flame);color:#fff;transform:rotate(-6deg)}
+.card h3{font-family:var(--disp);font-size:23px;font-weight:700;letter-spacing:-.015em;margin-bottom:10px}
+.card p{color:var(--muted);line-height:1.55;font-size:15.5px}
+.card ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.card li{font-size:12.5px;font-weight:600;padding:6px 11px;border-radius:99px;background:#f4efe6;color:#5a4a36}
+
+/* statement */
+.statement{background:var(--navy);padding:clamp(110px,14vw,200px) 0;overflow:hidden}
+.statement .glow{position:absolute;width:60vw;height:60vw;left:-15vw;top:10%;background:radial-gradient(closest-side,rgba(242,106,29,.18),transparent);pointer-events:none}
+.statement p.big{font-family:var(--disp);font-size:clamp(32px,5.2vw,76px);line-height:1.08;font-weight:700;letter-spacing:-.03em;max-width:1150px}
+.statement .w{color:rgba(255,255,255,.14);transition:color .25s}
+.statement .w.on{color:#fff}
+.statement .w.on.hl{color:var(--flame)}
+.sig{display:flex;align-items:center;gap:14px;margin-top:46px;color:#b9c3d3}
+.sig .av{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--blue),#1d3e6b);display:grid;place-items:center;font-family:var(--disp);font-weight:800;color:#fff}
+.sig b{display:block;color:#fff;font-size:17px}
+
+/* process */
+.process{background:var(--navy2);padding:clamp(80px,10vw,140px) 0}
+.process .lead{color:#b9c3d3;margin-top:18px}
+.steps{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:70px}
+.rail{position:absolute;left:0;right:0;top:27px;height:2px;background:rgba(255,255,255,.1)}
+.rail i{position:absolute;inset:0;background:linear-gradient(90deg,var(--flame),var(--flame2));transform:scaleX(var(--p,0));transform-origin:left}
+.step{position:relative}
+.num{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--navy2);border:2px solid rgba(255,255,255,.16);font-family:var(--disp);font-weight:800;font-size:18px;transition:background .5s,border-color .5s,color .5s}
+.step.lit .num{background:var(--flame);border-color:var(--flame)}
+.step h3{font-family:var(--disp);font-size:21px;font-weight:700;margin:26px 0 10px;letter-spacing:-.01em}
+.step p{color:#aab5c6;line-height:1.55;font-size:15.5px}
+
+/* why */
+.why{background:var(--paper);color:var(--ink-d);padding:clamp(80px,10vw,140px) 0}
+.why-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(40px,6vw,90px);align-items:start}
+.why .lead{color:var(--muted);margin-top:18px}
+.why .btn{margin-top:30px}
+.vals{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.val{padding:28px;border-radius:20px;background:#fff;border:1px solid #e7e1d6}
+.val svg{width:30px;height:30px;color:var(--flame);margin-bottom:18px}
+.val h3{font-family:var(--disp);font-size:20px;font-weight:700;margin-bottom:8px;letter-spacing:-.01em}
+.val p{color:var(--muted);line-height:1.55;font-size:15px}
+
+/* area */
+.area{background:var(--navy);padding:clamp(80px,10vw,130px) 0;overflow:hidden}
+.area .lead{color:#b9c3d3;margin-top:18px}
+.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:12px 18px;border-radius:99px;border:1px solid rgba(255,255,255,.16);font-weight:500;font-size:15.5px;color:#e6ebf3;transition:background .3s,border-color .3s}
+.chip:hover{background:rgba(242,106,29,.14);border-color:var(--flame)}
+.chip.main{background:var(--flame);border-color:var(--flame);color:#fff;font-weight:600}
+.pin{position:relative;width:100%;aspect-ratio:1;max-width:420px;margin:0 auto}
+.pin .ring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(242,106,29,.4);animation:ping 3.6s cubic-bezier(.2,.6,.3,1) infinite}
+.pin .ring:nth-child(2){animation-delay:1.2s}.pin .ring:nth-child(3){animation-delay:2.4s}
+@keyframes ping{from{transform:scale(.15);opacity:1}to{transform:scale(1);opacity:0}}
+.pin .dot{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:var(--flame);display:grid;place-items:center;box-shadow:0 0 60px rgba(242,106,29,.6)}
+.pin .dot svg{width:38px;height:38px;color:#fff}
+.pin .lbl{position:absolute;left:50%;top:calc(50% + 58px);transform:translateX(-50%);font-family:var(--disp);font-weight:800;letter-spacing:.2em;font-size:14px;color:#fff;white-space:nowrap}
+
+/* contact */
+.contact{background:linear-gradient(180deg,var(--navy2),var(--navy));padding:clamp(80px,10vw,140px) 0}
+.c-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.c-info .lead{color:#b9c3d3;margin-top:18px}
+.person{display:flex;align-items:center;gap:18px;margin-top:36px;padding:20px;border-radius:20px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
+.person img{width:96px;height:96px;border-radius:16px;background:#fff;object-fit:contain;padding:4px;flex:none}
+.person small{display:block;color:#9aa6b8;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.person b{display:block;font-family:var(--disp);font-size:24px;margin:4px 0 6px}
+.person a.ph{font-size:20px;font-weight:600;color:var(--flame2)}
+.c-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+form{background:#fff;color:var(--ink-d);border-radius:26px;padding:clamp(26px,3vw,40px);box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+form h3{font-family:var(--disp);font-size:26px;font-weight:700;letter-spacing:-.015em}
+form>p{color:var(--muted);margin:8px 0 24px;font-size:15px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:13px;font-weight:600;color:#3a4657;margin-bottom:14px}
+input,select,textarea{display:block;width:100%;margin-top:7px;padding:13px 14px;border-radius:12px;border:1px solid #dcd5c9;background:#faf8f4;font-size:15.5px;color:var(--ink-d);transition:border-color .25s,box-shadow .25s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--flame);box-shadow:0 0 0 4px rgba(242,106,29,.15)}
+textarea{resize:vertical;min-height:110px}
+form .btn{width:100%;margin-top:6px;height:52px;font-size:16px}
+.note{font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
+
+/* footer */
+footer{background:#070d1a;color:#9aa6b8;padding:40px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .logo{--k:1;flex:none;color:#fff}
+footer .logo b{font-size:16px}footer .logo small{font-size:10px}footer .logo svg{width:34px;height:34px}
+
+/* floating call (mobile) */
+.fab{position:fixed;right:16px;bottom:16px;z-index:60;display:none;width:58px;height:58px;border-radius:50%;background:var(--flame);color:#fff;place-items:center;box-shadow:0 12px 30px -8px rgba(242,106,29,.9)}
+.fab svg{width:26px;height:26px}
+.fab:before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--flame);animation:ping2 2.4s infinite}
+@keyframes ping2{from{transform:scale(1);opacity:.8}to{transform:scale(1.6);opacity:0}}
+
+@media (max-width:1020px){
+  .grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr;row-gap:44px}.rail{display:none}
+  .why-grid,.area-grid,.c-grid{grid-template-columns:1fr}
+  .sticky nav{display:none}
+  .pin{max-width:300px}
+}
+@media (max-width:820px){
+  :root{--u:1px}
+  .bar{padding:16px 16px 0}
+  .logo b{font-size:15px}.logo small{font-size:9px;letter-spacing:.16em}.logo svg{width:34px;height:34px}
+  .links,.side .tel,.bar .cta{display:none}
+  .lang{height:34px;font-size:13px}
+  .hero h1{margin-top:40px;padding:0 18px;font-size:clamp(34px,9.6vw,56px)}
+  .layer img,.home .cut{object-position:72% 62%!important}
+  .dock{width:100%;padding:0 16px 24px}
+  .toggle{width:100%;max-width:440px;height:74px}
+  .toggle b{font-size:18px}.toggle small{font-size:13px}
+  .cap{font-size:14px;max-width:360px}
+  .cap br{display:none}
+  .sticky .btn{display:none}
+  .fab{display:grid}
+}
+@media (max-width:600px){
+  .grid,.vals,.steps,.row{grid-template-columns:1fr}
+  .person{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  .track,.pin .ring,.fab:before{animation:none}
+  .brush path{animation:none;stroke-dashoffset:0}
+  .statement .w{color:#fff}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="flameG" x1="0" x2="1"><stop offset="0" stop-color="#f26a1d"/><stop offset="1" stop-color="#ffb347"/></linearGradient>
+    <symbol id="mark" viewBox="0 0 48 48">
+      <path d="M5 24 22 9l17 15" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M10 22v19h22V22" fill="#2f6fb2"/>
+      <rect x="15" y="26" width="9" height="8" rx="1" fill="#fff"/>
+      <path d="M38 4c3 4 6 7 6 12a6 6 0 0 1-12 0c0-3 2-5 3-7 0 3 1 4 2 4 1-3 0-6 1-9Z" fill="url(#flameG)"/>
+      <rect x="34" y="21" width="8" height="5" rx="1.2" fill="currentColor"/>
+      <path d="M36 26h4l-1 15h-2Z" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- Sticky bar (after hero) -->
+<header class="sticky" id="sticky" aria-label="Site navigation">
+  <a class="logo" href="#top" aria-label="Faith Property Pro Services LLC"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>FAITH PROPERTY</b><small>PRO SERVICES LLC</small></span></a>
+  <nav><a href="#services" data-i18n="n1">Services</a><a href="#process" data-i18n="n2">Process</a><a href="#why" data-i18n="n3">Why us</a><a href="#area" data-i18n="n4">Service area</a></nav>
+  <div class="right">
+    <button class="lang" type="button" data-lang-btn aria-label="Cambiar a español">ES</button>
+    <a class="btn btn-f" href="#contact" data-i18n="cta">Request an estimate</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- ================= HERO ================= -->
+<section class="hero" aria-label="Intro">
+  <div class="layer sky">
+    <img id="skyM" alt="" src="https://images.higgs.ai/?default=1&amp;output=webp&amp;url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261102_040343_a73684b4-3f71-4613-a843-c8be80fb1211.png&amp;w=1600&amp;q=80">
+    <img id="skyN" alt="" src="https://images.higgs.ai/?default=1&amp;output=webp&amp;url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261102_040308_f31964ab-ed8e-4ea4-90eb-3226c0859936.png&amp;w=1600&amp;q=80">
+  </div>
+  <div class="layer home">
+    <div class="set" id="setM">
+      <div class="layer ground"><img alt="" src="https://images.higgs.ai/?default=1&amp;output=webp&amp;url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261102_040259_1be34093-835e-4de4-b3a8-f875e6a74591.png&amp;w=2560&amp;q=85"></div>
+      <img class="cut" alt="A modern home in soft morning light" src="https://images.higgs.ai/?default=1&amp;output=webp&amp;url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261102_040416_e3b05fa4-cc80-4a43-afde-8a0a053933e9.png&amp;w=2560&amp;q=85">
+    </div>
+    <div class="set is-on" id="setN">
+      <div class="layer ground"><img alt="" src="https://images.higgs.ai/?default=1&amp;output=webp&amp;url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261102_040211_c8fd4865-285e-4c1f-8a37-4bfe0771357b.png&amp;w=2560&amp;q=85"></div>
+      <img class="cut" alt="The same home at dusk with warm lit windows" src="https://images.higgs.ai/?default=1&amp;output=webp&amp;url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261102_040415_2ab95096-8c39-449f-b36c-17c2813815a4.png&amp;w=2560&amp;q=85">
+    </div>
+  </div>
+  <div class="tilt"></div>
+  <canvas id="fog" aria-hidden="true"></canvas>
+  <div class="ui">
+    <div class="bar">
+      <a class="logo" href="#top" aria-label="Faith Property Pro Services LLC"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>FAITH PROPERTY</b><small>PRO SERVICES LLC</small></span></a>
+      <ul class="links">
+        <li><a href="#services" data-i18n="n1">Services</a></li><li><a href="#process" data-i18n="n2">Process</a></li><li><a href="#why" data-i18n="n3">Why us</a></li><li><a href="#area" data-i18n="n4">Service area</a></li><li><a href="#contact" data-i18n="n5">Contact</a></li>
+      </ul>
+      <div class="side">
+        <a class="tel" href="tel:+16788471249"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></svg>678-847-1249</a>
+        <button class="lang" type="button" data-lang-btn aria-label="Cambiar a español">ES</button>
+        <a class="cta" href="#contact" data-i18n="cta">Request an estimate</a>
+      </div>
+    </div>
+    <h1><span class="l1" data-i18n="h1a">Your Atlanta home,</span><span><i data-i18n="h1b">built and</i> <span class="y"><span data-i18n="h1c">remodeled right.</span><svg class="brush" viewBox="0 0 400 30" preserveAspectRatio="none" aria-hidden="true"><path d="M6 20C80 10 170 8 250 12s110 6 144-2"/></svg></span></span></h1>
+    <div class="dock">
+      <div class="toggle" role="group" aria-label="Time of day">
+        <button id="bm" type="button" aria-pressed="false"><b data-i18n="t1">Daylight</b><small data-i18n="t1s">Built to last</small></button>
+        <button id="bn" type="button" aria-pressed="true"><b data-i18n="t2">Evening</b><small data-i18n="t2s">Made to glow</small></button>
+      </div>
+      <p class="cap" data-i18n="cap">Remodeling, construction and pro services across metro Atlanta. <br>One crew, one point of contact: <b>Johny Cruz</b>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<!-- ================= SERVICES ================= -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sv-head">
+      <div class="rv">
+        <span class="eyebrow" data-i18n="s_eye">What we do</span>
+        <h2 class="h2" data-i18n="s_h">From one room<br>to the whole house.</h2>
+      </div>
+      <p class="lead rv" style="--d:1" data-i18n="s_l">Remodels, new builds and the everyday fixes that keep a property in shape. One team handles it start to finish, so nothing falls between trades.</p>
+    </div>
+    <div class="grid">
+      <article class="card rv" style="--d:0">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 10h18M8 6h.01M12 6h.01M9 14h6"/></svg></div>
+        <h3 data-i18n="c1">Kitchen remodeling</h3>
+        <p data-i18n="c1p">New layouts, cabinets, countertops, backsplashes and lighting, planned around how your family actually cooks.</p>
+        <ul><li data-i18n="c1a">Cabinets</li><li data-i18n="c1b">Countertops</li><li data-i18n="c1c">Backsplash</li></ul>
+      </article>
+      <article class="card rv" style="--d:1">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z"/><path d="M6 12V5a2 2 0 0 1 4 0M7 20l-1 2M17 20l1 2"/></svg></div>
+        <h3 data-i18n="c2">Bathroom remodeling</h3>
+        <p data-i18n="c2p">Walk-in showers, tubs, vanities and tile work. Clean lines, solid waterproofing, finishes that hold up.</p>
+        <ul><li data-i18n="c2a">Showers</li><li data-i18n="c2b">Vanities</li><li data-i18n="c2c">Tile</li></ul>
+      </article>
+      <article class="card rv" style="--d:2">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="15" height="6" rx="1.5"/><path d="M18 6h2v5h-8v3"/><rect x="10" y="14" width="4" height="7" rx="1"/></svg></div>
+        <h3 data-i18n="c3">Interior & exterior painting</h3>
+        <p data-i18n="c3p">Careful prep, sharp cut lines and durable paint, inside and out. Walls, trim, cabinets, siding and decks.</p>
+        <ul><li data-i18n="c3a">Interior</li><li data-i18n="c3b">Exterior</li><li data-i18n="c3c">Cabinets</li></ul>
+      </article>
+      <article class="card rv" style="--d:0">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v18H3zM3 9h18M3 15h18M9 3v6M15 9v6M9 15v6"/></svg></div>
+        <h3 data-i18n="c4">Flooring & tile</h3>
+        <p data-i18n="c4p">Hardwood, luxury vinyl, laminate and tile installed level, tight and ready for daily life.</p>
+        <ul><li data-i18n="c4a">Hardwood</li><li data-i18n="c4b">LVP</li><li data-i18n="c4c">Tile</li></ul>
+      </article>
+      <article class="card rv" style="--d:1">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-6 7 6v11"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3 data-i18n="c5">Construction & additions</h3>
+        <p data-i18n="c5p">Room additions, basements, decks, framing and structural work, built to code and built to last.</p>
+        <ul><li data-i18n="c5a">Additions</li><li data-i18n="c5b">Basements</li><li data-i18n="c5c">Decks</li></ul>
+      </article>
+      <article class="card rv" style="--d:2">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4Z"/></svg></div>
+        <h3 data-i18n="c6">Repairs & maintenance</h3>
+        <p data-i18n="c6p">Drywall, carpentry, doors, trim, pressure washing and punch lists for homeowners, landlords and property managers.</p>
+        <ul><li data-i18n="c6a">Drywall</li><li data-i18n="c6b">Carpentry</li><li data-i18n="c6c">Rentals</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATEMENT ================= -->
+<section class="statement" aria-label="Our promise">
+  <div class="glow"></div>
+  <div class="wrap">
+    <span class="eyebrow rv" data-i18n="st_eye">Our promise</span>
+    <p class="big" id="big" data-i18n="st" style="margin-top:28px">Every wall we touch should look *better* than the day it was built, and every client should know exactly what's happening in their home.</p>
+    <div class="sig rv"><div class="av">JC</div><div><b>Johny Cruz</b><span data-i18n="st_s">Faith Property Pro Services LLC</span></div></div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="process" id="process">
+  <div class="wrap">
+    <span class="eyebrow rv" data-i18n="p_eye">How it works</span>
+    <h2 class="h2 rv" data-i18n="p_h">Four steps. No surprises.</h2>
+    <p class="lead rv" data-i18n="p_l">You always know what comes next, what it costs and when we'll be there.</p>
+    <div class="steps" id="steps">
+      <div class="rail"><i></i></div>
+      <div class="step rv" style="--d:0"><div class="num">01</div><h3 data-i18n="p1">Call or text</h3><p data-i18n="p1p">Tell Johny what you have in mind. Photos help. We'll set a time to come see it.</p></div>
+      <div class="step rv" style="--d:1"><div class="num">02</div><h3 data-i18n="p2">Walkthrough & estimate</h3><p data-i18n="p2p">We measure, listen and send a clear written estimate with scope, materials and timeline.</p></div>
+      <div class="step rv" style="--d:2"><div class="num">03</div><h3 data-i18n="p3">We build</h3><p data-i18n="p3p">The crew works clean and on schedule, with regular updates so you're never guessing.</p></div>
+      <div class="step rv" style="--d:3"><div class="num">04</div><h3 data-i18n="p4">Final walkthrough</h3><p data-i18n="p4p">We walk the finished job together and fix any detail before we call it done.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY ================= -->
+<section class="why" id="why">
+  <div class="wrap why-grid">
+    <div class="rv">
+      <span class="eyebrow" data-i18n="w_eye">Why Faith Property</span>
+      <h2 class="h2" data-i18n="w_h">Built on trust,<br>finished with pride.</h2>
+      <p class="lead" data-i18n="w_l">A home project is personal. We treat your house like our own and your time like it matters, because it does.</p>
+      <a class="btn btn-d" href="#contact" data-i18n="cta">Request an estimate</a>
+    </div>
+    <div class="vals">
+      <div class="val rv" style="--d:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><h3 data-i18n="v1">One point of contact</h3><p data-i18n="v1p">You deal with Johny directly, from the first call to the final walkthrough.</p></div>
+      <div class="val rv" style="--d:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><h3 data-i18n="v2">Clear written estimates</h3><p data-i18n="v2p">Scope, materials and price in writing before work starts. No vague numbers.</p></div>
+      <div class="val rv" style="--d:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M6 21V11M18 21V11M3 11l9-7 9 7"/><path d="M10 15h4"/></svg><h3 data-i18n="v3">Clean, respectful job sites</h3><p data-i18n="v3p">Floors protected, debris hauled, and your home left tidy at the end of every day.</p></div>
+      <div class="val rv" style="--d:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M9 10h.01M12 10h.01M15 10h.01"/></svg><h3 data-i18n="v4">English & Spanish</h3><p data-i18n="v4p">Talk to us in the language you're most comfortable with. Nothing gets lost in translation.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AREA ================= -->
+<section class="area" id="area">
+  <div class="wrap area-grid">
+    <div>
+      <span class="eyebrow rv" data-i18n="a_eye">Service area</span>
+      <h2 class="h2 rv" data-i18n="a_h">Rooted in Atlanta.<br>Working across the metro.</h2>
+      <p class="lead rv" data-i18n="a_l">Don't see your city? Call anyway. If we can get there, we'll take care of you.</p>
+      <div class="chips" style="margin-top:34px" id="chips"></div>
+    </div>
+    <div class="pin rv" aria-hidden="true"><span class="ring"></span><span class="ring"></span><span class="ring"></span><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><div class="lbl">ATLANTA, GA</div></div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="wrap c-grid">
+    <div class="c-info rv">
+      <span class="eyebrow" data-i18n="ct_eye">Contact</span>
+      <h2 class="h2" data-i18n="ct_h">Let's talk about<br>your project.</h2>
+      <p class="lead" data-i18n="ct_l">Call or text anytime. Tell us what you need and we'll set up a visit.</p>
+      <div class="person">
+        <img src="assets/logo.png" alt="Faith Property Pro Services LLC logo">
+        <div><small data-i18n="ct_r">Owner · Your contact</small><b>Johny Cruz</b><a class="ph" href="tel:+16788471249">678-847-1249</a></div>
+      </div>
+      <div class="c-btns">
+        <a class="btn btn-f" href="tel:+16788471249"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></svg><span data-i18n="call">Call Johny</span></a>
+        <a class="btn btn-o" href="sms:+16788471249"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg><span data-i18n="text">Send a text</span></a>
+      </div>
+    </div>
+    <form id="form" class="rv" style="--d:1" novalidate>
+      <h3 data-i18n="f_h">Request an estimate</h3>
+      <p data-i18n="f_p">Fill this in and it opens a text message to Johny, ready to send.</p>
+      <div class="row">
+        <label><span data-i18n="f_n">Name</span><input name="name" required autocomplete="name"></label>
+        <label><span data-i18n="f_c">City</span><input name="city" autocomplete="address-level2"></label>
+      </div>
+      <label><span data-i18n="f_s">Service</span>
+        <select name="service">
+          <option data-i18n="c1">Kitchen remodeling</option><option data-i18n="c2">Bathroom remodeling</option><option data-i18n="c3">Interior & exterior painting</option>
+          <option data-i18n="c4">Flooring & tile</option><option data-i18n="c5">Construction & additions</option><option data-i18n="c6">Repairs & maintenance</option><option data-i18n="f_o">Something else</option>
+        </select>
+      </label>
+      <label><span data-i18n="f_m">Tell us about the project</span><textarea name="msg" data-i18n-ph="f_mp" placeholder="Rooms, size, timeline, anything that helps."></textarea></label>
+      <button class="btn btn-f" type="submit"><span data-i18n="f_b">Send to Johny</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="note" data-i18n="f_note">Prefer to talk? Call 678-847-1249.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Faith Property Pro Services LLC"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>FAITH PROPERTY</b><small>PRO SERVICES LLC</small></span></a>
+    <span data-i18n="ft">Remodeling · Construction · Pro services · Atlanta, GA</span>
+    <span>© <span id="yr"></span> Faith Property Pro Services LLC · <a href="tel:+16788471249">678-847-1249</a></span>
+  </div>
+</footer>
+
+<a class="fab" href="tel:+16788471249" aria-label="Call Johny Cruz"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></svg></a>
+
+<script>
+/* ================= i18n ================= */
+const T={
+en:{n1:"Services",n2:"Process",n3:"Why us",n4:"Service area",n5:"Contact",cta:"Request an estimate",
+h1a:"Your Atlanta home,",h1b:"built and",h1c:"remodeled right.",t1:"Daylight",t1s:"Built to last",t2:"Evening",t2s:"Made to glow",
+cap:"Remodeling, construction and pro services across metro Atlanta. <br>One crew, one point of contact: <b>Johny Cruz</b>.",
+s_eye:"What we do",s_h:"From one room<br>to the whole house.",s_l:"Remodels, new builds and the everyday fixes that keep a property in shape. One team handles it start to finish, so nothing falls between trades.",
+c1:"Kitchen remodeling",c1p:"New layouts, cabinets, countertops, backsplashes and lighting, planned around how your family actually cooks.",c1a:"Cabinets",c1b:"Countertops",c1c:"Backsplash",
+c2:"Bathroom remodeling",c2p:"Walk-in showers, tubs, vanities and tile work. Clean lines, solid waterproofing, finishes that hold up.",c2a:"Showers",c2b:"Vanities",c2c:"Tile",
+c3:"Interior & exterior painting",c3p:"Careful prep, sharp cut lines and durable paint, inside and out. Walls, trim, cabinets, siding and decks.",c3a:"Interior",c3b:"Exterior",c3c:"Cabinets",
+c4:"Flooring & tile",c4p:"Hardwood, luxury vinyl, laminate and tile installed level, tight and ready for daily life.",c4a:"Hardwood",c4b:"LVP",c4c:"Tile",
+c5:"Construction & additions",c5p:"Room additions, basements, decks, framing and structural work, built to code and built to last.",c5a:"Additions",c5b:"Basements",c5c:"Decks",
+c6:"Repairs & maintenance",c6p:"Drywall, carpentry, doors, trim, pressure washing and punch lists for homeowners, landlords and property managers.",c6a:"Drywall",c6b:"Carpentry",c6c:"Rentals",
+st_eye:"Our promise",st:"Every wall we touch should look *better* than the day it was built, and every client should know exactly what's happening in their home.",st_s:"Faith Property Pro Services LLC",
+p_eye:"How it works",p_h:"Four steps. No surprises.",p_l:"You always know what comes next, what it costs and when we'll be there.",
+p1:"Call or text",p1p:"Tell Johny what you have in mind. Photos help. We'll set a time to come see it.",
+p2:"Walkthrough & estimate",p2p:"We measure, listen and send a clear written estimate with scope, materials and timeline.",
+p3:"We build",p3p:"The crew works clean and on schedule, with regular updates so you're never guessing.",
+p4:"Final walkthrough",p4p:"We walk the finished job together and fix any detail before we call it done.",
+w_eye:"Why Faith Property",w_h:"Built on trust,<br>finished with pride.",w_l:"A home project is personal. We treat your house like our own and your time like it matters, because it does.",
+v1:"One point of contact",v1p:"You deal with Johny directly, from the first call to the final walkthrough.",
+v2:"Clear written estimates",v2p:"Scope, materials and price in writing before work starts. No vague numbers.",
+v3:"Clean, respectful job sites",v3p:"Floors protected, debris hauled, and your home left tidy at the end of every day.",
+v4:"English & Spanish",v4p:"Talk to us in the language you're most comfortable with. Nothing gets lost in translation.",
+a_eye:"Service area",a_h:"Rooted in Atlanta.<br>Working across the metro.",a_l:"Don't see your city? Call anyway. If we can get there, we'll take care of you.",
+ct_eye:"Contact",ct_h:"Let's talk about<br>your project.",ct_l:"Call or text anytime. Tell us what you need and we'll set up a visit.",ct_r:"Owner · Your contact",call:"Call Johny",text:"Send a text",
+f_h:"Request an estimate",f_p:"Fill this in and it opens a text message to Johny, ready to send.",f_n:"Name",f_c:"City",f_s:"Service",f_o:"Something else",f_m:"Tell us about the project",f_mp:"Rooms, size, timeline, anything that helps.",f_b:"Send to Johny",f_note:"Prefer to talk? Call 678-847-1249.",
+ft:"Remodeling · Construction · Pro services · Atlanta, GA",
+mq:["Kitchens","Bathrooms","Painting","Flooring","Additions","Basements","Decks","Drywall","Repairs"],
+sms:(f)=>`Hi Johny, I'm ${f.name}${f.city?` from ${f.city}`:""}. I'm interested in: ${f.service}. ${f.msg}`,
+need:"Please add your name.",langBtn:"ES",langAria:"Cambiar a español"},
+es:{n1:"Servicios",n2:"Proceso",n3:"Por qué nosotros",n4:"Zona",n5:"Contacto",cta:"Pedir presupuesto",
+h1a:"Tu casa en Atlanta,",h1b:"construida y",h1c:"remodelada bien.",t1:"De día",t1s:"Hecha para durar",t2:"De noche",t2s:"Hecha para brillar",
+cap:"Remodelación, construcción y servicios profesionales en todo Atlanta. <br>Un solo equipo, un solo contacto: <b>Johny Cruz</b>.",
+s_eye:"Lo que hacemos",s_h:"De un cuarto<br>a toda la casa.",s_l:"Remodelaciones, obra nueva y los arreglos del día a día que mantienen una propiedad en forma. Un solo equipo de principio a fin.",
+c1:"Remodelación de cocinas",c1p:"Nueva distribución, gabinetes, encimeras, backsplash e iluminación, pensados para cómo cocina tu familia.",c1a:"Gabinetes",c1b:"Encimeras",c1c:"Backsplash",
+c2:"Remodelación de baños",c2p:"Duchas, tinas, vanities y trabajos de azulejo. Líneas limpias, buena impermeabilización y acabados que duran.",c2a:"Duchas",c2b:"Vanities",c2c:"Azulejo",
+c3:"Pintura interior y exterior",c3p:"Buena preparación, cortes limpios y pintura resistente, por dentro y por fuera. Paredes, molduras, gabinetes, siding y decks.",c3a:"Interior",c3b:"Exterior",c3c:"Gabinetes",
+c4:"Pisos y cerámica",c4p:"Madera, vinil de lujo, laminado y cerámica, instalados nivelados, firmes y listos para el uso diario.",c4a:"Madera",c4b:"Vinil",c4c:"Cerámica",
+c5:"Construcción y ampliaciones",c5p:"Cuartos nuevos, sótanos, decks, estructura y obra, hechos según código y para durar.",c5a:"Ampliaciones",c5b:"Sótanos",c5c:"Decks",
+c6:"Reparaciones y mantenimiento",c6p:"Drywall, carpintería, puertas, molduras, lavado a presión y pendientes para dueños, caseros y administradores.",c6a:"Drywall",c6b:"Carpintería",c6c:"Rentas",
+st_eye:"Nuestra promesa",st:"Cada pared que tocamos debe quedar *mejor* que el día en que se construyó, y cada cliente debe saber exactamente qué pasa en su casa.",st_s:"Faith Property Pro Services LLC",
+p_eye:"Cómo trabajamos",p_h:"Cuatro pasos. Sin sorpresas.",p_l:"Siempre sabes qué sigue, cuánto cuesta y cuándo llegamos.",
+p1:"Llama o escribe",p1p:"Cuéntale a Johny lo que tienes en mente. Las fotos ayudan. Agendamos una visita.",
+p2:"Visita y presupuesto",p2p:"Medimos, escuchamos y te enviamos un presupuesto claro por escrito con alcance, materiales y tiempos.",
+p3:"Construimos",p3p:"El equipo trabaja limpio y a tiempo, con avances frecuentes para que nunca estés adivinando.",
+p4:"Revisión final",p4p:"Revisamos juntos el trabajo terminado y corregimos cualquier detalle antes de darlo por hecho.",
+w_eye:"Por qué Faith Property",w_h:"Basados en confianza,<br>terminados con orgullo.",w_l:"Un proyecto en casa es algo personal. Tratamos tu casa como la nuestra y tu tiempo como lo que vale.",
+v1:"Un solo contacto",v1p:"Tratas directamente con Johny, desde la primera llamada hasta la revisión final.",
+v2:"Presupuestos claros",v2p:"Alcance, materiales y precio por escrito antes de empezar. Nada de números vagos.",
+v3:"Obras limpias y respetuosas",v3p:"Pisos protegidos, escombros retirados y tu casa ordenada al final de cada día.",
+v4:"Inglés y español",v4p:"Habla con nosotros en el idioma que prefieras. Nada se pierde en la traducción.",
+a_eye:"Zona de servicio",a_h:"Con raíces en Atlanta.<br>Trabajando en todo el metro.",a_l:"¿No ves tu ciudad? Llama de todos modos. Si podemos llegar, te atendemos.",
+ct_eye:"Contacto",ct_h:"Hablemos de<br>tu proyecto.",ct_l:"Llama o escribe cuando quieras. Cuéntanos qué necesitas y agendamos una visita.",ct_r:"Dueño · Tu contacto",call:"Llamar a Johny",text:"Enviar mensaje",
+f_h:"Pide tu presupuesto",f_p:"Llénalo y se abre un mensaje de texto para Johny, listo para enviar.",f_n:"Nombre",f_c:"Ciudad",f_s:"Servicio",f_o:"Otra cosa",f_m:"Cuéntanos del proyecto",f_mp:"Cuartos, tamaño, fechas, lo que ayude.",f_b:"Enviar a Johny",f_note:"¿Prefieres hablar? Llama al 678-847-1249.",
+ft:"Remodelación · Construcción · Servicios profesionales · Atlanta, GA",
+mq:["Cocinas","Baños","Pintura","Pisos","Ampliaciones","Sótanos","Decks","Drywall","Reparaciones"],
+sms:(f)=>`Hola Johny, soy ${f.name}${f.city?` de ${f.city}`:""}. Me interesa: ${f.service}. ${f.msg}`,
+need:"Por favor escribe tu nombre.",langBtn:"EN",langAria:"Switch to English"}
+};
+const cities=["Atlanta","Marietta","Smyrna","Sandy Springs","Roswell","Alpharetta","Decatur","Dunwoody","Duluth","Lawrenceville","Kennesaw","Norcross","Peachtree Corners","Stone Mountain"];
+let lang=localStorage.getItem('fp-lang')||((navigator.language||'').toLowerCase().startsWith('es')?'es':'en');
+
+function setLang(l){
+  lang=l;localStorage.setItem('fp-lang',l);document.documentElement.lang=l;
+  const d=T[l];
+  document.querySelectorAll('[data-i18n]').forEach(el=>{const v=d[el.dataset.i18n];if(typeof v==='string')el.innerHTML=v});
+  document.querySelectorAll('[data-i18n-ph]').forEach(el=>el.placeholder=d[el.dataset.i18nPh]);
+  document.querySelectorAll('[data-lang-btn]').forEach(b=>{b.textContent=d.langBtn;b.setAttribute('aria-label',d.langAria)});
+  const items=[...d.mq,...d.mq].map(w=>`<span>${w}</span>`).join('');
+  document.getElementById('track').innerHTML=items+items;
+  splitBig();
+}
+document.querySelectorAll('[data-lang-btn]').forEach(b=>b.onclick=()=>setLang(lang==='en'?'es':'en'));
+
+/* chips */
+document.getElementById('chips').innerHTML=cities.map((c,i)=>`<span class="chip rv${i===0?' main':''}" style="--d:${i*.5}">${c}</span>`).join('');
+
+/* statement word fill */
+const big=document.getElementById('big');let words=[];
+function splitBig(){
+  const raw=T[lang].st;
+  big.innerHTML=raw.split(' ').map(w=>{const hl=w.includes('*');return `<span class="w${hl?' hl':''}">${w.replace(/\*/g,'')}</span>`}).join(' ');
+  words=[...big.querySelectorAll('.w')];fill();
+}
+function fill(){
+  if(!words.length)return;
+  const r=big.getBoundingClientRect(),vh=innerHeight;
+  const p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35)));
+  const n=Math.round(p*words.length);
+  words.forEach((w,i)=>w.classList.toggle('on',i<n));
+}
+
+/* process rail */
+const steps=document.getElementById('steps'),rail=steps.querySelector('.rail i'),stepEls=[...steps.querySelectorAll('.step')];
+function railP(){
+  const r=steps.getBoundingClientRect();
+  const p=Math.min(1,Math.max(0,(innerHeight*.75-r.top)/(innerHeight*.5)));
+  rail.style.setProperty('--p',p.toFixed(3));
+  stepEls.forEach((s,i)=>s.classList.toggle('lit',p>=i/(stepEls.length-1)-.02));
+}
+
+/* sticky bar */
+const sticky=document.getElementById('sticky'),hero=document.querySelector('.hero');
+function onScroll(){
+  sticky.classList.toggle('show',scrollY>hero.offsetHeight*.85);
+  fill();railP();
+}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* form -> SMS */
+document.getElementById('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=Object.fromEntries(new FormData(e.target));
+  if(!f.name.trim()){alert(T[lang].need);e.target.name.focus();return}
+  const body=T[lang].sms({name:f.name.trim(),city:f.city.trim(),service:f.service,msg:f.msg.trim()});
+  location.href='sms:+16788471249?&body='+encodeURIComponent(body);
+});
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+/* ================= HERO SCENE ================= */
+const root=document.documentElement.style,$=id=>document.getElementById(id);
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const SINK=240,RISE=820,DEPTH=.27;
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const smooth=(a,b,x)=>{x=clamp((x-a)/(b-a));return x*x*(3-2*x)};
+let night=1,target=1,from=1,start=-1e9,queued=null,swapped=true,k=1,heroOn=true;
+
+const cv=$('fog'),gl=cv.getContext('webgl2',{alpha:true,premultipliedAlpha:true,antialias:false});
+let U={};
+if(gl){
+  const vs=`#version 300 es
+  void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,0,1);}`;
+  const fs=`#version 300 es
+  precision highp float;
+  uniform vec2 R;uniform float T,S,K;out vec4 O;
+  float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+  float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+    return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+  float fbm(vec2 p){float a=.5,s=0.;mat2 m=mat2(1.6,1.2,-1.2,1.6);p=mat2(.8,.6,-.6,.8)*p+5.3;for(int i=0;i<5;i++){s+=a*n(p);p=m*p;a*=.5;}return s;}
+  void main(){
+    vec2 uv=gl_FragCoord.xy/R;uv.y=1.-uv.y;
+    float asp=R.x/R.y;vec2 p=vec2(uv.x*asp,uv.y);
+    float t=T*.05;
+    vec2 w=vec2(fbm(p*1.3+vec2(t,-t*.6)),fbm(p*1.3+vec2(-t*.8,t)+7.));
+    float d=fbm(p*1.9+w*1.7+vec2(t*1.6,-t*1.1+S*.5));
+    float e=fbm(p*.9-w+vec2(-t,t*.5)+3.);
+    float low=smoothstep(.70,1.04,uv.y+(d-.5)*.34);
+    float side=smoothstep(.2,.0,uv.x+(e-.5)*.28)+smoothstep(.8,1.,uv.x+(e-.5)*.28);
+    side*=smoothstep(.25,.6,uv.y)*.2;
+    float wisps=smoothstep(.5,.78,d)*smoothstep(.22,.5,uv.y)*smoothstep(.86,.6,uv.y)*.18;
+    float rest=clamp(low+side+wisps,0.,1.);
+    float front=1.02-S*.68;
+    float rise=smoothstep(front-.02,front+.26,uv.y+(d-.5)*.5);
+    float haze=S*(.3+.46*d);
+    float a=clamp(max(rest,max(rise*.97,haze)),0.,1.);
+    vec3 dayA=vec3(.97,.93,.84),dayB=vec3(.79,.78,.71);
+    vec3 nitA=vec3(.40,.45,.57),nitB=vec3(.15,.19,.29);
+    vec3 c=mix(mix(dayB,dayA,d*1.15),mix(nitB,nitA,d*1.1),K);
+    float porch=exp(-dot((uv-vec2(.72,.74))*vec2(1.7,2.6),(uv-vec2(.72,.74))*vec2(1.7,2.6))*3.2);
+    c=mix(c,vec3(.95,.48,.18),K*porch*.42*(1.-S));
+    O=vec4(c*a,a);
+  }`;
+  const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);
+    if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o};
+  const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));
+  gl.linkProgram(pr);gl.useProgram(pr);
+  for(const u of['R','T','S','K'])U[u]=gl.getUniformLocation(pr,u);
+}
+function size(){
+  if(!gl)return;
+  const w=Math.round(Math.min(innerWidth,960)),h=Math.round(w*innerHeight/innerWidth);
+  if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;gl.viewport(0,0,w,h)}
+}
+addEventListener('resize',size);size();
+new IntersectionObserver(es=>{heroOn=es[0].isIntersecting}).observe(hero);
+
+function show(n){$('setM').classList.toggle('is-on',!n);$('setN').classList.toggle('is-on',!!n)}
+let animating=false,clock=0;
+function begin(n,now){target=n;from=k;start=now;swapped=false;animating=true}
+function pick(n){
+  if(n===target&&queued===null)return;
+  $('bm').setAttribute('aria-pressed',!n);$('bn').setAttribute('aria-pressed',!!n);
+  if(calm){target=night=n;k=n;show(n);root.setProperty('--k',n);root.setProperty('--k2',n);return}
+  if(animating)queued=n;else begin(n,clock);
+}
+$('bm').onclick=()=>pick(0);$('bn').onclick=()=>pick(1);
+
+function frame(now){
+  clock=now;
+  const d=now-start;let y=0,s=0,dip=0,k2=k;
+  if(animating){
+    if(d<SINK){const x=d/SINK;y=x*x*(3-2*x)*DEPTH}
+    else{
+      if(!swapped){swapped=true;night=target;show(target)}
+      const x=clamp((d-SINK)/RISE);y=Math.pow(1-x,3.4)*DEPTH;
+    }
+    s=smooth(0,SINK*.92,d)*(1-smooth(SINK+70,SINK+RISE*.92,d));
+    dip=smooth(30,190,d)*(1-smooth(330,720,d));
+    k=from+(target-from)*smooth(120,520,d);
+    k2=from+(target-from)*smooth(340,760,d);
+    if(d>=SINK+RISE){animating=false;k=k2=target;y=s=dip=0;if(queued!==null&&queued!==target){const q=queued;queued=null;begin(q,now)}else queued=null}
+  }
+  root.setProperty('--sink',(y*innerHeight).toFixed(1)+'px');
+  root.setProperty('--k',k.toFixed(3));root.setProperty('--k2',k2.toFixed(3));root.setProperty('--dip',dip.toFixed(3));
+  if(gl&&(heroOn||animating)){gl.uniform2f(U.R,cv.width,cv.height);gl.uniform1f(U.T,now/1000);gl.uniform1f(U.S,s);gl.uniform1f(U.K,k);gl.drawArrays(gl.TRIANGLES,0,3)}
+}
+function loop(t){frame(t);requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+
+setLang(lang);onScroll();
+</script>
+</body>
+</html>
